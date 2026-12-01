@@ -9,7 +9,7 @@
   const entries = categories.flatMap(category => (category.groups || [{id: 'items', items: category.items}]).flatMap(group =>
     group.items.map(item => ({
       id: item.id,
-      name: item.name, categoryId: category.id, groupId: group.id,
+      name: item.name, image: item.image, categoryId: category.id, groupId: group.id,
       search: normalize(`${category.name} ${group.name || ''} ${item.name}`)
     }))
   ));
@@ -189,13 +189,24 @@
           section.setAttribute('aria-label', currentCategory.name);
         }
         const list = element('div', 'achievement-list');
+        list.classList.toggle('achievement-list--illustrated', groupEntries.some(entry => entry.image));
         for (const entry of groupEntries) {
           const label = element('label', 'achievement');
+          label.classList.toggle('achievement--illustrated', Boolean(entry.image));
           const checkbox = element('input');
           checkbox.type = 'checkbox';
           checkbox.checked = completed.has(entry.id);
           checkbox.dataset.entry = entry.id;
-          label.append(checkbox, element('span', '', entry.name));
+          label.append(checkbox);
+          if (entry.image) {
+            const icon = element('img', 'achievement-icon');
+            icon.src = entry.image;
+            icon.alt = '';
+            icon.width = 96;
+            icon.height = 96;
+            label.append(icon);
+          }
+          label.append(element('span', '', entry.name));
           list.append(label);
         }
         section.append(list);

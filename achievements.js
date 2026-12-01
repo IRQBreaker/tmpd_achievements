@@ -1,5 +1,5 @@
 /* Each item has a permanent ID. Edit names freely; never change or reuse IDs.
- * New achievements need new, unique IDs. Next available ID: ach-158. */
+ * New achievements need new, unique IDs. Next available ID: ach-191. */
 window.TMPD_CATEGORIES = [
   {
     id: 'admin-bears', name: 'Admin bears', image: 'icons/admin-bears.png',
@@ -45,6 +45,45 @@ window.TMPD_CATEGORIES = [
       {id: 'ach-032', name: 'Viper'},
       {id: 'ach-033', name: 'Wudro'},
       {id: 'ach-034', name: 'Ziggy'}
+    ]
+  },
+  {
+    id: 'fog-teddybears', name: 'FOG Teddybears', image: 'icons/fog-teddybears/ach-163.png',
+    kicker: 'COLLECT & COMPLETE', description: 'Collect all 33 FOG teddybears. Match each bear by its colors and pattern.',
+    items: [
+      {id: 'ach-177', name: 'Black & Gold', image: 'icons/fog-teddybears/ach-177.png'},
+      {id: 'ach-179', name: 'Black, White & Tan Patches', image: 'icons/fog-teddybears/ach-179.png'},
+      {id: 'ach-188', name: 'Blue & Orange', image: 'icons/fog-teddybears/ach-188.png'},
+      {id: 'ach-162', name: 'Blue & White Patches', image: 'icons/fog-teddybears/ach-162.png'},
+      {id: 'ach-170', name: 'Blue Camouflage', image: 'icons/fog-teddybears/ach-170.png'},
+      {id: 'ach-161', name: 'Blue Spots', image: 'icons/fog-teddybears/ach-161.png'},
+      {id: 'ach-167', name: 'Blue Swirls', image: 'icons/fog-teddybears/ach-167.png'},
+      {id: 'ach-182', name: 'Burgundy Plaid', image: 'icons/fog-teddybears/ach-182.png'},
+      {id: 'ach-176', name: 'Gold Geometric', image: 'icons/fog-teddybears/ach-176.png'},
+      {id: 'ach-174', name: 'Green Camouflage', image: 'icons/fog-teddybears/ach-174.png'},
+      {id: 'ach-181', name: 'Grey Plaid', image: 'icons/fog-teddybears/ach-181.png'},
+      {id: 'ach-166', name: 'Lavender Hearts', image: 'icons/fog-teddybears/ach-166.png'},
+      {id: 'ach-185', name: 'Orange & Grey Stripes', image: 'icons/fog-teddybears/ach-185.png'},
+      {id: 'ach-190', name: 'Orange & Yellow', image: 'icons/fog-teddybears/ach-190.png'},
+      {id: 'ach-160', name: 'Pastel Lilac', image: 'icons/fog-teddybears/ach-160.png'},
+      {id: 'ach-159', name: 'Pastel Mint & Yellow', image: 'icons/fog-teddybears/ach-159.png'},
+      {id: 'ach-189', name: 'Pastel Peach & Lilac', image: 'icons/fog-teddybears/ach-189.png'},
+      {id: 'ach-158', name: 'Pastel Pink & White', image: 'icons/fog-teddybears/ach-158.png'},
+      {id: 'ach-163', name: 'Pastel Rainbow', image: 'icons/fog-teddybears/ach-163.png'},
+      {id: 'ach-187', name: 'Pastel Yellow', image: 'icons/fog-teddybears/ach-187.png'},
+      {id: 'ach-165', name: 'Pink & Purple', image: 'icons/fog-teddybears/ach-165.png'},
+      {id: 'ach-172', name: 'Pink Camouflage', image: 'icons/fog-teddybears/ach-172.png'},
+      {id: 'ach-171', name: 'Pink Glitter', image: 'icons/fog-teddybears/ach-171.png'},
+      {id: 'ach-164', name: 'Purple & Black Camouflage', image: 'icons/fog-teddybears/ach-164.png'},
+      {id: 'ach-184', name: 'Purple & Blue Nebula', image: 'icons/fog-teddybears/ach-184.png'},
+      {id: 'ach-180', name: 'Purple Galaxy', image: 'icons/fog-teddybears/ach-180.png'},
+      {id: 'ach-168', name: 'Rainbow Galaxy', image: 'icons/fog-teddybears/ach-168.png'},
+      {id: 'ach-169', name: 'Red & Black Camouflage', image: 'icons/fog-teddybears/ach-169.png'},
+      {id: 'ach-178', name: 'Red Hearts', image: 'icons/fog-teddybears/ach-178.png'},
+      {id: 'ach-175', name: 'Red Monogram', image: 'icons/fog-teddybears/ach-175.png'},
+      {id: 'ach-183', name: 'Red Plaid', image: 'icons/fog-teddybears/ach-183.png'},
+      {id: 'ach-173', name: 'Red, White & Blue Camouflage', image: 'icons/fog-teddybears/ach-173.png'},
+      {id: 'ach-186', name: 'Turquoise', image: 'icons/fog-teddybears/ach-186.png'}
     ]
   },
   {

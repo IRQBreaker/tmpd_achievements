@@ -1,6 +1,6 @@
 # TMPD achievement journal
 
-A standalone, responsive checklist for all 157 supplied DayZ achievements in nine categories. “Admin photos” lists “All FOG Admins” first, followed by the other photos alphabetically. “Eat it all” contains five subcategories. Uses the supplied artwork, plain HTML/CSS/JavaScript, and browser `localStorage`. There are no dependencies, external requests, accounts, or build steps.
+A standalone, responsive checklist for all 190 supplied DayZ achievements in ten categories. “Admin photos” lists “All FOG Admins” first, followed by the other photos alphabetically. “FOG Teddybears” contains 33 illustrated entries. “Eat it all” contains five subcategories. Uses the supplied artwork, plain HTML/CSS/JavaScript, and browser `localStorage`. There are no runtime dependencies, external requests, accounts, or build steps.
 
 ## Run
 
@@ -13,6 +13,12 @@ python3 -m http.server 8000
 ```
 
 Then visit `http://localhost:8000`. You can also upload the same files to any static web host. The icon sheet is the original artwork reference; individual category images are used in the interface.
+
+## FOG teddybear icons
+
+The 33 icons in `icons/fog-teddybears/` are direct 240 × 240 pixel crops of the enlarged product previews in `fog_teddybears/`. Colors and patterns are descriptive labels for identification, rather than official item names. The entries are alphabetized and use permanent IDs `ach-158` through `ach-190`.
+
+`icons/fog-teddybears/sources.json` maps each permanent ID to its original screenshot and records the crop rectangle. To regenerate the icons, run `python3 tools/crop_fog_teddybears.py` with Pillow installed. This is an optional asset maintenance tool; the website itself needs only the cropped icons, not Python, Pillow, or the original screenshots.
 
 ## Using the journal
 
