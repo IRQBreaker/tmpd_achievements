@@ -48,7 +48,7 @@ window.TMPD_CATEGORIES = [
     ]
   },
   {
-    id: 'fog-teddybears', name: 'FOG Teddybears', image: 'icons/fog-teddybears/ach-163.png',
+    id: 'fog-teddybears', name: 'FOG Teddybears', image: 'icons/fog-teddybears.png',
     kicker: 'COLLECT & COMPLETE', description: 'Collect all 33 FOG teddybears. Match each bear by its colors and pattern.',
     items: [
       {id: 'ach-177', name: 'Black & Gold', image: 'icons/fog-teddybears/ach-177.png'},

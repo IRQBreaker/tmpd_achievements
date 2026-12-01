@@ -16,6 +16,8 @@ Then visit `http://localhost:8000`. You can also upload the same files to any st
 
 ## FOG teddybear icons
 
+The category icon, `icons/fog-teddybears.png`, uses the same weathered, hand-painted survival-game style as the existing category artwork: muted colors, distressed fabric, a charcoal background, and an aged ivory frame. It was generated with the built-in image generation tool using the existing category icons and FOG bear crops as references. The full prompt and reference list are saved in `tools/prompts/fog-teddybears.txt`.
+
 The 33 icons in `icons/fog-teddybears/` are direct 240 × 240 pixel crops of the enlarged product previews in `fog_teddybears/`. Colors and patterns are descriptive labels for identification, rather than official item names. The entries are alphabetized and use permanent IDs `ach-158` through `ach-190`.
 
 `icons/fog-teddybears/sources.json` maps each permanent ID to its original screenshot and records the crop rectangle. To regenerate the icons, run `python3 tools/crop_fog_teddybears.py` with Pillow installed. This is an optional asset maintenance tool; the website itself needs only the cropped icons, not Python, Pillow, or the original screenshots.
