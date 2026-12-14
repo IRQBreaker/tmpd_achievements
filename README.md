@@ -1,4 +1,4 @@
-# TMPD achievement journal
+# TMPDI achievement journal
 
 A standalone, responsive checklist for all 217 supplied DayZ achievements in twelve categories. “Admin photos” lists “All FOG Admins” first, followed by the other photos alphabetically. “FOG Teddybears” contains 33 illustrated entries. “Eat it all” contains five subcategories. “Hunter” tracks kills of 20 animal types, and “Unfriendly” tracks kills of five friendly animal types. Uses the supplied artwork, plain HTML/CSS/JavaScript, and browser `localStorage`. There are no runtime dependencies, external requests, accounts, or build steps.
 
