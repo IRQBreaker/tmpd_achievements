@@ -1,6 +1,6 @@
 # TMPD achievement journal
 
-A standalone, responsive checklist for all 190 supplied DayZ achievements in ten categories. “Admin photos” lists “All FOG Admins” first, followed by the other photos alphabetically. “FOG Teddybears” contains 33 illustrated entries. “Eat it all” contains five subcategories. Uses the supplied artwork, plain HTML/CSS/JavaScript, and browser `localStorage`. There are no runtime dependencies, external requests, accounts, or build steps.
+A standalone, responsive checklist for all 217 supplied DayZ achievements in twelve categories. “Admin photos” lists “All FOG Admins” first, followed by the other photos alphabetically. “FOG Teddybears” contains 33 illustrated entries. “Eat it all” contains five subcategories. “Hunter” tracks kills of 20 animal types, and “Unfriendly” tracks kills of five friendly animal types. Uses the supplied artwork, plain HTML/CSS/JavaScript, and browser `localStorage`. There are no runtime dependencies, external requests, accounts, or build steps.
 
 ## Run
 
@@ -34,6 +34,8 @@ Progress is personal to the browser profile and address (origin). It does not sy
 
 ## Editing achievements
 
+Checklist additions preserve existing progress: all existing achievement IDs, the version 2 storage key, and the backup format remain the same. Newly added entries start unchecked. Imports of existing version 2 backups restore their checked IDs and leave new entries unchecked. The Hunter/Unfriendly update adds IDs `ach-191` through `ach-217`, including a separate Stryder entry in both admin categories.
+
 Update `achievements.js`. Every achievement has an explicit, permanent ID separate from its display name:
 
 ```js
@@ -55,6 +57,10 @@ Completed IDs for items absent from the current checklist are preserved in saves
 }
 ```
 
-This version starts a fresh journal for the server wipe. Version 1 browser saves are not loaded, and version 1 backups cannot be imported; no migration is provided. JSON remains the backup format; permanent IDs make renaming safe.
+The original transition to version 2 started a fresh journal for the server wipe. Subsequent checklist updates reuse that same version 2 storage and preserve progress. Version 1 browser saves are not loaded, and version 1 backups cannot be imported; no migration is provided. JSON remains the backup format; permanent IDs make renaming safe.
 
 Multiple tabs on the same origin update each other when storage changes. If two tabs change progress simultaneously, the last save wins.
+
+## Generated category artwork
+
+`icons/hunter.png` and `icons/unfriendly.png` were made with the built-in image generation tool, using the existing category icons as style references. They match the weathered painted textures, earthy colors, charcoal background, and aged ivory border. The full generation prompts are saved in `tools/prompts/hunter.txt` and `tools/prompts/unfriendly.txt`.

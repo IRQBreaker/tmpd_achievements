@@ -1,5 +1,5 @@
 /* Each item has a permanent ID. Edit names freely; never change or reuse IDs.
- * New achievements need new, unique IDs. Next available ID: ach-191. */
+ * New achievements need new, unique IDs. Next available ID: ach-218. */
 window.TMPD_CATEGORIES = [
   {
     id: 'admin-bears', name: 'Admin bears', image: 'icons/admin-bears.png',
@@ -17,6 +17,7 @@ window.TMPD_CATEGORIES = [
       {id: 'ach-010', name: 'Prs7'},
       {id: 'ach-011', name: 'Rodney'},
       {id: 'ach-012', name: 'Spork'},
+      {id: 'ach-191', name: 'Stryder'},
       {id: 'ach-013', name: 'Trei'},
       {id: 'ach-014', name: 'Viper'},
       {id: 'ach-015', name: 'Wudro'},
@@ -41,6 +42,7 @@ window.TMPD_CATEGORIES = [
       {id: 'ach-028', name: 'Kim'},
       {id: 'ach-029', name: 'Prs7'},
       {id: 'ach-030', name: 'Rodney'},
+      {id: 'ach-192', name: 'Stryder'},
       {id: 'ach-031', name: 'Trei'},
       {id: 'ach-032', name: 'Viper'},
       {id: 'ach-033', name: 'Wudro'},
@@ -269,6 +271,43 @@ window.TMPD_CATEGORIES = [
           {id: 'ach-157', name: 'Tomato Soup'}
         ]
       }
+    ]
+  },
+  {
+    id: 'hunter', name: 'Hunter', image: 'icons/hunter.png',
+    kicker: 'TRACK THE HUNT', description: 'Follow the tracks through the apocalypse. One hunt at a time.',
+    items: [
+      {id: 'ach-193', name: 'Black Goat'},
+      {id: 'ach-194', name: 'Brown Goat'},
+      {id: 'ach-195', name: 'Chicken'},
+      {id: 'ach-196', name: 'Doe'},
+      {id: 'ach-197', name: 'Ewe'},
+      {id: 'ach-198', name: 'Hind'},
+      {id: 'ach-199', name: 'Male Goat'},
+      {id: 'ach-200', name: 'Pig'},
+      {id: 'ach-201', name: 'Ram'},
+      {id: 'ach-202', name: 'Red Bull'},
+      {id: 'ach-203', name: 'Red Cow'},
+      {id: 'ach-204', name: 'Red/White Bull'},
+      {id: 'ach-205', name: 'Red/White Cow'},
+      {id: 'ach-206', name: 'Roe Buck'},
+      {id: 'ach-207', name: 'Rooster'},
+      {id: 'ach-208', name: 'Stag'},
+      {id: 'ach-209', name: 'White Bull'},
+      {id: 'ach-210', name: 'White Cow'},
+      {id: 'ach-211', name: 'White Goat'},
+      {id: 'ach-212', name: 'Wild Boar'}
+    ]
+  },
+  {
+    id: 'unfriendly', name: 'Unfriendly', image: 'icons/unfriendly.png',
+    kicker: 'TRACK THE HUNT', description: 'Fluff, feathers, and a few ruffled friendships. Take a walk on the wild side.',
+    items: [
+      {id: 'ach-213', name: 'Fox'},
+      {id: 'ach-214', name: 'Hare'},
+      {id: 'ach-215', name: 'Red Chicken'},
+      {id: 'ach-216', name: 'Rooster'},
+      {id: 'ach-217', name: 'Spotted Chicken'}
     ]
   }
 ];
